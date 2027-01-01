@@ -1,296 +1,75 @@
 
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#090914">
-  <meta name="description" content="CypherGamess - Your world of gaming, gameplay videos and gaming news.">
-  <title>CypherGamess 😜 | Gaming Hub</title>
-
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      background: #090914;
-      color: #ffffff;
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-    }
-
-    header {
-      background: #111120;
-      padding: 18px 6%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 15px;
-      border-bottom: 1px solid #292344;
-    }
-
-    .logo {
-      color: #a970ff;
-      font-size: 23px;
-      font-weight: 900;
-    }
-
-    nav {
-      display: flex;
-      gap: 18px;
-      flex-wrap: wrap;
-    }
-
-    nav a {
-      color: white;
-      text-decoration: none;
-      font-size: 14px;
-    }
-
-    nav a:hover {
-      color: #b58aff;
-    }
-
-    .hero {
-      text-align: center;
-      padding: 85px 20px;
-      background: radial-gradient(ellipse at top, #30205d, #090914 70%);
-    }
-
-    .hero h1 {
-      font-size: clamp(36px, 8vw, 62px);
-      margin-bottom: 15px;
-    }
-
-    .hero h1 span {
-      color: #ad7aff;
-    }
-
-    .hero p {
-      color: #c7c3d8;
-      max-width: 520px;
-      margin: 0 auto 25px;
-    }
-
-    .btn {
-      display: inline-block;
-      background: #8950ed;
-      color: white;
-      padding: 12px 24px;
-      border-radius: 8px;
-      text-decoration: none;
-      font-weight: bold;
-    }
-
-    .btn:hover {
-      background: #a477ff;
-    }
-
-    section {
-      padding: 55px 6%;
-    }
-
-    .section-title {
-      font-size: 27px;
-      margin-bottom: 25px;
-    }
-
-    .section-title span {
-      color: #a970ff;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
-    }
-
-    .card {
-      background: #151526;
-      border: 1px solid #30264b;
-      border-radius: 12px;
-      padding: 22px;
-      transition: 0.2s;
-    }
-
-    .card:hover {
-      transform: translateY(-5px);
-      border-color: #9862f5;
-    }
-
-    .game-art {
-      height: 135px;
-      border-radius: 9px;
-      background: linear-gradient(135deg, #37216d, #15152b);
-      display: grid;
-      place-items: center;
-      font-size: 48px;
-      margin-bottom: 15px;
-    }
-
-    .card h3 {
-      margin-bottom: 8px;
-    }
-
-    .card p {
-      color: #aaa7bb;
-      font-size: 14px;
-      margin-bottom: 15px;
-    }
-
-    .card a {
-      color: #b48aff;
-      text-decoration: none;
-      font-weight: bold;
-    }
-
-    .video-box {
-      background: #151526;
-      border: 1px solid #30264b;
-      border-radius: 12px;
-      padding: 35px 20px;
-      text-align: center;
-    }
-
-    .video-box .play {
-      font-size: 55px;
-      margin-bottom: 12px;
-    }
-
-    .news-label {
-      color: #a970ff;
-      font-size: 12px;
-      font-weight: bold;
-      text-transform: uppercase;
-    }
-
-    footer {
-      text-align: center;
-      padding: 30px 15px;
-      background: #111120;
-      color: #aaa7bb;
-      border-top: 1px solid #292344;
-    }
-
-    @media (max-width: 600px) {
-      header {
-        justify-content: center;
-        text-align: center;
-      }
-
-      nav {
-        justify-content: center;
-        gap: 13px;
-      }
-
-      .hero {
-        padding: 65px 18px;
-      }
-
-      section {
-        padding: 40px 5%;
-      }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b16">
+<meta name="description" content="CypherGames — play browser games on mobile and desktop.">
+<title>CypherGames 😜 — Play Online</title>
+<style>
+:root{--bg:#080b16;--panel:#121a2c;--panel2:#19233a;--line:#2c3855;--muted:#aab5cf;--white:#f7f8ff;--purple:#9061ff;--cyan:#39d8ee}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#33205b 0,transparent 35%),var(--bg);color:var(--white);font-family:system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#080b16ed;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:66px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:950;letter-spacing:-.6px;font-size:1.22rem}.brand span{color:var(--cyan)}nav{display:flex;gap:20px;color:var(--muted);font-size:.9rem}nav a:hover{color:white}
+.hero{padding:56px 0 38px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:24px}.eyebrow{color:var(--cyan);font-size:.75rem;font-weight:850;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(2.7rem,7vw,4.8rem);line-height:.98;letter-spacing:-3px;margin:13px 0}.gradient{background:linear-gradient(90deg,#fff,#b99cff,#39d8ee);background-clip:text;color:transparent}.hero p{max-width:570px;color:var(--muted);line-height:1.7}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:11px;padding:11px 16px;background:linear-gradient(100deg,var(--purple),#4d8dff);color:#fff;font-weight:800;cursor:pointer}.btn:hover{filter:brightness(1.12)}.btn.secondary{background:#202b45;border:1px solid var(--line)}
+.hero .btn{margin:10px 8px 0 0}.hero-art{height:220px;border:1px solid #574483;border-radius:24px;background:linear-gradient(145deg,#29194d,#103d4a);display:grid;place-items:center;font-size:6rem;position:relative;overflow:hidden}.hero-art:before,.hero-art:after{content:"";position:absolute;width:210px;height:210px;border:1px solid #ffffff24;border-radius:50%}.hero-art:after{width:300px;height:300px}.hero-art span{z-index:1;filter:drop-shadow(0 12px 20px #0008)}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:20px 0 15px}.section-head h2{font-size:1.55rem;margin:0}.section-head p{margin:4px 0 0;color:var(--muted);font-size:.9rem}
+.controls{display:flex;gap:10px;margin-bottom:15px;flex-wrap:wrap}.search,.select{background:var(--panel);border:1px solid var(--line);border-radius:11px;color:white;padding:12px;font:inherit}.search{flex:1;min-width:180px}.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 13px}.chip{white-space:nowrap;border:1px solid var(--line);border-radius:30px;background:var(--panel);color:var(--muted);padding:8px 13px;cursor:pointer}.chip.active{background:#49367a;border-color:#8c6ce4;color:white}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.game-card{background:linear-gradient(155deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:17px;overflow:hidden;transition:.18s}.game-card:hover{transform:translateY(-3px);border-color:#7661bd}.cover{height:132px;display:grid;place-items:center;font-size:3.5rem;background:linear-gradient(135deg,#33215b,#124050)}.game-card:nth-child(3n+2) .cover{background:linear-gradient(135deg,#4a2549,#1e3155)}.game-card:nth-child(3n) .cover{background:linear-gradient(135deg,#17444b,#30204e)}
+.card-body{padding:14px}.card-line{display:flex;justify-content:space-between;align-items:center;gap:8px}.card-body h3{margin:0;font-size:1.05rem}.tag{font-size:.7rem;color:#d8caff;background:#493779;padding:4px 8px;border-radius:30px;white-space:nowrap}.card-body p{min-height:42px;color:var(--muted);font-size:.84rem;line-height:1.5}.card-body .btn{width:100%}.empty{display:none;text-align:center;color:var(--muted);padding:24px}
+.player-section{margin:34px 0 20px;scroll-margin-top:80px;background:linear-gradient(145deg,#17152b,#101b2d);border:1px solid #51417b;border-radius:20px;padding:18px}.player-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.player-head h2{margin:0;font-size:1.35rem}.player-box{margin-top:14px;min-height:230px;background:#070c18;border:1px solid var(--line);border-radius:14px;padding:12px;display:grid;place-items:center;text-align:center}.player-box iframe{width:100%;max-width:960px;height:560px;border:0;border-radius:10px;background:#000}.player-placeholder{padding:35px 10px}.player-placeholder .emoji{font-size:3.3rem}.player-placeholder p{color:var(--muted);line-height:1.6}
+.info{margin:22px 0;padding:15px 17px;background:#101829;border:1px solid var(--line);border-radius:13px;color:var(--muted);font-size:.85rem;line-height:1.65}.info strong{color:white}
+footer{border-top:1px solid var(--line);margin-top:42px;padding:22px 0;color:var(--muted);font-size:.84rem}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:38px}.hero-art{height:150px;font-size:4.5rem}.grid{grid-template-columns:repeat(2,1fr)}nav{gap:12px;font-size:.82rem}.player-box iframe{height:520px}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.cover{height:115px}.nav{height:60px}.brand{font-size:1.08rem}nav a:last-child{display:none}.player-section{padding:12px}.player-box{padding:6px}.player-box iframe{height:520px}}
+</style>
 </head>
-
 <body>
-
-  <header>
-    <div class="logo">CYPHERGAMESS 😜</div>
-
-    <nav>
-      <a href="#home">Home</a>
-      <a href="#games">Games</a>
-      <a href="#videos">Videos</a>
-      <a href="#news">News</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero" id="home">
-      <h1>WELCOME TO <span>CYPHERGAMESS</span></h1>
-      <p>
-        Your world of gaming! Discover exciting games,
-        watch gameplay videos and stay updated with gaming news.
-      </p>
-      <a href="#games" class="btn">EXPLORE GAMES 🎮</a>
-    </section>
-
-    <section id="games">
-      <h2 class="section-title">FEATURED <span>GAMES</span></h2>
-
-      <div class="grid">
-        <article class="card">
-          <div class="game-art">🏎️</div>
-          <h3>Blur</h3>
-          <p>Discover racing gameplay and exciting moments.</p>
-          <a href="#videos">Watch gameplay →</a>
-        </article>
-
-        <article class="card">
-          <div class="game-art">⚔️</div>
-          <h3>Action Games</h3>
-          <p>Explore exciting action gaming adventures.</p>
-          <a href="#videos">Explore videos →</a>
-        </article>
-
-        <article class="card">
-          <div class="game-art">🗺️</div>
-          <h3>Adventure Games</h3>
-          <p>Discover amazing worlds and adventures.</p>
-          <a href="#videos">Explore videos →</a>
-        </article>
-      </div>
-    </section>
-
-    <section id="videos">
-      <h2 class="section-title">LATEST <span>GAMEPLAY</span></h2>
-
-      <div class="video-box">
-        <div class="play">▶️</div>
-        <h3>CypherGamess Gameplay Videos</h3>
-        <p>Our gameplay videos will appear here.</p>
-        <br>
-        <a class="btn"
-           href="https://www.youtube.com/"
-           target="_blank" rel="noopener">
-          VISIT YOUTUBE
-        </a>
-      </div>
-    </section>
-
-    <section id="news">
-      <h2 class="section-title">GAMING <span>NEWS</span></h2>
-
-      <div class="grid">
-        <article class="card">
-          <span class="news-label">Gaming Updates</span>
-          <h3>Welcome to CypherGamess!</h3>
-          <p>Your new destination for gaming videos, discoveries and updates.</p>
-        </article>
-
-        <article class="card">
-          <span class="news-label">Gaming Community</span>
-          <h3>More Games. More Action.</h3>
-          <p>Stay tuned as we bring more gaming content to the platform.</p>
-        </article>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <p>© 2026 CypherGamess 😜. All rights reserved.</p>
-    <p>YOUR WORLD. YOUR GAMES. YOUR SKILL.</p>
-  </footer>
-
-</body>
-</html>
+<header><div class="wrap nav"><a class="brand" href="#">CYPHER<span>GAMES</span> 😜</a><nav><a href="#library">Games</a><a href="#player">Play area</a><a href="#about">About</a></nav></div></header>
+<main class="wrap">
+<section class="hero">
+ <div><div class="eyebrow">Your browser gaming hub</div><h1>PLAY ONLINE.<br><span class="gradient">LEVEL UP.</span></h1>
+ <p>Pick a game and play right here on CypherGames. Start with arcade, puzzle and flying challenges designed to run in your browser on phones and computers.</p>
+ <a class="btn" href="#library">Explore games ↓</a><a class="btn secondary" href="#player">Open play area</a></div>
+ <div class="hero-art" aria-label="Game controller"><span>🎮</span></div>
+</section>
+<section id="library">
+ <div class="section-head"><div><h2>Game library</h2><p>Choose a title and launch it in the player below.</p></div></div>
+ <div class="controls"><input class="search" id="search" type="search" placeholder="Search games..." aria-label="Search games"><select class="select" id="sort" aria-label="Sort games"><option value="featured">Featured first</option><option value="az">Name A–Z</option></select></div>
+ <div class="chips" id="chips">
+  <button class="chip active" data-cat="All">All games</button><button class="chip" data-cat="Arcade">Arcade</button><button class="chip" data-cat="Puzzle">Puzzle</button><button class="chip" data-cat="Adventure">Adventure</button><button class="chip" data-cat="Strategy">Strategy</button>
+ </div>
+ <div class="grid" id="grid">
+  <article class="game-card" data-title="Orbit Brake" data-cat="Arcade" data-emoji="🪐" data-url="https://www.uploadarcade.com/embed/orbit-brake" data-desc="A one-button gravity challenge. Hold to thrust and release to fall."><div class="cover">🪐</div><div class="card-body"><div class="card-line"><h3>Orbit Brake</h3><span class="tag">Arcade</span></div><p>Control your movement through a gravity-based arcade challenge.</p><button class="btn play">PLAY NOW</button></div></article>
+  <article class="game-card" data-title="Cloud Courier" data-cat="Adventure" data-emoji="☁️" data-url="https://www.uploadarcade.com/embed/cloud-courier" data-desc="A one-button flying game. Keep your courier airborne."><div class="cover">☁️</div><div class="card-body"><div class="card-line"><h3>Cloud Courier</h3><span class="tag">Adventure</span></div><p>Take to the skies in a quick one-button flying challenge.</p><button class="btn play">PLAY NOW</button></div></article>
+  <article class="game-card" data-title="Color Relay" data-cat="Arcade" data-emoji="🌈" data-url="https://www.uploadarcade.com/embed/color-relay" data-desc="Match the gate and switch in time in this reflex game."><div class="cover">🌈</div><div class="card-body"><div class="card-line"><h3>Color Relay</h3><span class="tag">Arcade</span></div><p>Match the gate and switch at the right moment.</p><button class="btn play">PLAY NOW</button></div></article>
+  <article class="game-card" data-title="Lantern Lines" data-cat="Puzzle" data-emoji="🏮" data-url="https://www.uploadarcade.com/embed/lantern-lines" data-desc="Connect every pair without crossing paths."><div class="cover">🏮</div><div class="card-body"><div class="card-line"><h3>Lantern Lines</h3><span class="tag">Puzzle</span></div><p>Connect matching points without crossing the lines.</p><button class="btn play">PLAY NOW</button></div></article>
+  <article class="game-card" data-title="Codebreaker" data-cat="Puzzle" data-emoji="🔐" data-url="https://www.uploadarcade.com/embed/codebreaker" data-desc="Crack the hidden color code in ten guesses."><div class="cover">🔐</div><div class="card-body"><div class="card-line"><h3>Codebreaker</h3><span class="tag">Puzzle</span></div><p>Use logic and clues to crack the hidden colour code.</p><button class="btn play">PLAY NOW</button></div></article>
+  <article class="game-card" data-title="Slide Fifteen" data-cat="Puzzle" data-emoji="🔢" data-url="https://www.uploadarcade.com/embed/slide-fifteen" data-desc="Slide the tiles back into numerical order."><div class="cover">🔢</div><div class="card-body"><div class="card-line"><h3>Slide Fifteen</h3><span class="tag">Puzzle</span></div><p>Slide the numbered tiles back into the right order.</p><button class="btn play">PLAY NOW</button></div></article>
+  <article class="game-card" data-title="Lamp Grid" data-cat="Puzzle" data-emoji="💡" data-url="https://www.uploadarcade.com/embed/lamp-grid" data-desc="Switch off every light by flipping neighbouring cells."><div class="cover">💡</div><div class="card-body"><div class="card-line"><h3>Lamp Grid</h3><span class="tag">Puzzle</span></div><p>Plan each move to switch off every light on the grid.</p><button class="btn play">PLAY NOW</button></div></article>
+  <article class="game-card" data-title="Flip Pairs" data-cat="Puzzle" data-emoji="🃏" data-url="https://www.uploadarcade.com/embed/flip-pairs" data-desc="Flip two cards and remember where the pairs hide."><div class="cover">🃏</div><div class="card-body"><div class="card-line"><h3>Flip Pairs</h3><span class="tag">Puzzle</span></div><p>Test your memory by matching pairs of cards.</p><button class="btn play">PLAY NOW</button></div></article>
+  <article class="game-card" data-title="Pocket Reactor" data-cat="Strategy" data-emoji="⚙️" data-url="https://www.uploadarcade.com/embed/pocket-reactor" data-desc="Balance the reactor grid before it overheats."><div class="cover">⚙️</div><div class="card-body"><div class="card-line"><h3>Pocket Reactor</h3><span class="tag">Strategy</span></div><p>Think ahead and balance the grid in this strategy game.</p><button class="btn play">PLAY NOW</button></div></article>
+  <article class="game-card" data-title="Signal Garden" data-cat="Puzzle" data-emoji="🎨" data-url="https://www.uploadarcade.com/embed/signal-garden" data-desc="Watch the colour sequence and repeat the pattern."><div class="cover">🎨</div><div class="card-body"><div class="card-line"><h3>Signal Garden</h3><span class="tag">Puzzle</span></div><p>Remember the sequence and repeat it correctly.</p><button class="btn play">PLAY NOW</button></div></article>
+ </div><div class="empty" id="empty">No games found. Try another search or category.</div>
+</section>
+<section class="player-section" id="player"><div class="player-head"><h2 id="playerTitle">🎮 Game player</h2><button class="btn secondary" id="closeGame">Close game</button></div>
+ <div class="player-box" id="playerBox"><div class="player-placeholder"><div class="emoji">🕹️</div><h3>Choose a game to start</h3><p>Tap PLAY NOW on any game card. The selected game will load here.</p></div></div>
+</section>
+<section class="info" id="about"><strong>About CypherGames 😜</strong><br>This starter library embeds original browser games from Upload Arcade, which publishes embed instructions for its games. Games are loaded only after you press PLAY NOW. More categories such as racing, sports, open-world and survival can be added as suitable games with permission to embed are confirmed. <a href="https://www.uploadarcade.com/embeddable-games" target="_blank" rel="noopener" style="color:#bda5ff;text-decoration:underline">Game source and embedding details</a>.</section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> CypherGames 😜 · Play smart. Discover more.</div></footer>
+<script>
+const cards=[...document.querySelectorAll('.game-card')],search=document.getElementById('search'),empty=document.getElementById('empty'),grid=document.getElementById('grid');let category='All';
+function filter(){const q=search.value.toLowerCase().trim();let visible=0;cards.forEach(c=>{const ok=(category==='All'||c.dataset.cat===category)&&c.dataset.title.toLowerCase().includes(q);c.style.display=ok?'':'none';if(ok)visible++});empty.style.display=visible?'none':'block'}
+search.addEventListener('input',filter);
+document.querySelectorAll('.chip').forEach(chip=>chip.addEventListener('click',()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));chip.classList.add('active');category=chip.dataset.cat;filter()}));
+document.getElementById('sort').addEventListener('change',e=>{const sorted=[...cards].sort((a,b)=>e.target.value==='az'?a.dataset.title.localeCompare(b.dataset.title):0);sorted.forEach(c=>grid.appendChild(c));filter()});
+cards.forEach(card=>card.querySelector('.play').addEventListener('click',()=>launch(card)));
+function launch(card){const box=document.getElementById('playerBox');document.getElementById('playerTitle').textContent='🎮 '+card.dataset.title;box.innerHTML='';const frame=document.createElement('iframe');frame.src=card.dataset.url;frame.title=card.dataset.title+' browser game';frame.loading='lazy';frame.allow='fullscreen';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';box.appendChild(frame);document.getElementById('player').scrollIntoView({behavior:'smooth'});}
+document.getElementById('closeGame').addEventListener('click',()=>{document.getElementById('playerBox').innerHTML='<div class="player-placeholder"><div class="emoji">🕹️</div><h3>Choose a game to start</h3><p>Tap PLAY NOW on any game card. The selected game will load here.</p></div>';document.getElementById('playerTitle').textContent='🎮 Game player'});document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
